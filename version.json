@@ -1,8 +1,8 @@
 {
 	"godot": "4.8-stable (official)",
-	"groesse": 22342284,
-	"paket": "Zombie-Basebuild-0.12.pck",
-	"sha256": "42d1ff56d9af4b1f942582c6adfbf2a4500567622607dfd8ddc3a747126b276c",
+	"groesse": 83299368,
+	"paket": "Zombie-Basebuild-0.13.pck",
+	"sha256": "3fc88a547f3c22696f97367257418391312d75d83062e0334c295f9584af2b24",
 	"spielstand": "40eccae53c4fda6ced38960351d691fc",
-	"version": "0.12"
+	"version": "0.13"
 }
